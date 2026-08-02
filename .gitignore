@@ -1,0 +1,25 @@
+# Secrets / credentials
+token.json
+token_*.json
+*.token
+.env
+.env.*
+
+# Local outputs
+*.m3u
+*.m3u8
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
